@@ -62,6 +62,20 @@ dotfiles 管理外のファイルが `~/.config/mise/` にある場合はエラ�
 3. `mise.lock` の diff を確認してコミットする
 4. `mise install` で新バージョンをインストールする
 
+## Perl のモジュール
+
+mise の perl (skaji/relocatable-perl) は、cpanm で入れたモジュールを perl 本体の
+`site_perl` に直接置く。そのため perl のバージョンを上げるとモジュールは引き継がれない。
+
+自分で入れたモジュールは `cpanfile` に列挙してある (依存で入るものは書かない)。
+perl を上げたら `config.toml` と lock を更新したあと、以下で入れ直す:
+
+```bash
+cpanm --installdeps --cpanfile ~/.config/mise/cpanfile .
+```
+
+新しくモジュールを常用するようになったら `cpanfile` にも追記する。
+
 ## 補足 (マルチプラットフォーム)
 
 `mise.lock` はツールごとに platform (OS/arch) 別の URL と checksum を持つ形式

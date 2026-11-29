@@ -1,0 +1,30 @@
+# mise で入れた perl にグローバルに入れておく CPAN モジュール。
+# 依存として入るものは書かず、自分で入れたものだけを列挙する。
+# perl のバージョンを上げたら以下で入れ直す (README.md 参照):
+#   cpanm --installdeps --cpanfile ~/.config/mise/cpanfile .
+
+# CPAN モジュール開発
+requires 'Minilla';
+requires 'App::ChangeShebang';
+
+# Web / HTTP
+requires 'Starlet';
+requires 'Plack::Middleware::Deflater';
+requires 'HTTP::Body';
+requires 'HTTP::Parser::XS';
+requires 'HTTP::Proxy';
+requires 'Test::Fake::HTTPD';
+requires 'Net::DNS::Lite';
+requires 'Net::IDN::Encode';
+requires 'Mozilla::CA';
+
+# テンプレート / テキスト処理
+requires 'Text::Xslate';
+requires 'Text::Markdown::Discount';
+requires 'Unicode::EastAsianWidth';
+requires 'XML::Twig';
+
+# その他
+requires 'Env::Sanctify';
+requires 'IO::Callback';
+requires 'Perl::Destruct::Level';
