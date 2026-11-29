@@ -18,9 +18,9 @@
 golangci-lint = "2.15.0"
 awscli = "2.42.1"
 go = '1.27.4'
-# 26.x はまだ Current で LTS ではないので 24 系 (LTS) を維持する
-node = '24.22.3'
-python = '3.14.10'
+# LTS 系を使う (26.x は 2026-10 に LTS 入り)
+node = '26.13.1'
+python = '3.15.2'
 perl = '5.42.2'
 uv = '0.13.9'
 rust = "1.100.0"
@@ -46,7 +46,8 @@ packer = "1.16.2"
 "github:k1LoW/git-wt" = "v0.30.0"
 dotenvx = "2.38.2"
 zellij = "0.46.0"
-duckdb = "1.5.6"
+# 最近使っていないので無効化
+# duckdb = "1.5.6"
 codex = "0.171.0"
 fd = "10.5.2"
 tmux = "3.8"
