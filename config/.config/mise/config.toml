@@ -1,41 +1,41 @@
 [tools]
 
 "github:tokuhirom/ashron" = "v2026.309.2"
-"github:tokuhirom/mutsu" = "v0.21.0"
+"github:tokuhirom/mutsu" = "v0.26.1"
 # ターミナル用 Markdown ビューア (mermaid 図は mmdc = mermaid-cli にフォールバック)
-"github:tokuhirom/mdroll" = "v0.3.0"
+"github:tokuhirom/mdroll" = "v0.4.2"
 
 # pipx バックエンドだと python のバージョン 3.13 で削除された audioop に依存しているために動かない。
 # uv でもだめ。
 # 素直に、uv tool でインストールするしかない。
 # "uv:aider-chat" = "0.86.2"
 
-"github:yagi-agent/yagi" = "v0.0.44"
+"github:yagi-agent/yagi" = "v0.0.47"
 "github:tokuhirom/logcmd" = "v2026.407.0"
 
-"github:k1LoW/mo" = "v1.6.3"
+"github:k1LoW/mo" = "v1.8.2"
 
-golangci-lint = "2.13.2"
-awscli = "2.35.22"
-go = '1.27.3'
+golangci-lint = "2.15.0"
+awscli = "2.42.1"
+go = '1.27.4'
 # 26.x はまだ Current で LTS ではないので 24 系 (LTS) を維持する
-node = '24.18.0'
-python = '3.14.6'
+node = '24.22.3'
+python = '3.14.10'
 perl = '5.42.2'
-uv = '0.11.27'
-rust = "1.99.0"
+uv = '0.13.9'
+rust = "1.100.0"
 # https://github.com/asdf-community/asdf-php?tab=readme-ov-file#macos
 # brew install gmp libsodium imagemagick
 # php = "8.3.17"
 # gradle が問題起こしがちなので最新の LTS をつかうこと
-java = "25.0.2"
-gh = "2.96.0"
-ghq = "1.10.1"
+java = "25.0.5"
+gh = "2.105.0"
+ghq = "1.12.0"
 # vim = "9.1.1825"
-watchexec = "2.5.1"
-bun = "1.3.14"
-terraform = "1.15.8"
-packer = "1.15.4"
+watchexec = "2.8.0"
+bun = "1.4.5"
+terraform = "1.17.2"
+packer = "1.16.2"
 # opencode は更新頻度高いので brew によせる。。と思ったが、opencode がぶっ壊れてるケースの絞り込みとかもしたいので難しい。
 # opencode = "1.14.20"
 # opencode v2 (コマンド名は opencode2)。mise registry 未対応なので npm の next タグ経由で入れる。
@@ -43,44 +43,44 @@ packer = "1.15.4"
 # postinstall でプラットフォーム別バイナリを取得するので allow_builds が必須。
 # (npm_args = "--ignore-scripts=false" だと、mise 内蔵の aube でインストールされる環境で効かない)
 "npm:@opencode-ai/cli" = { version = "0.0.0-beta-17823", allow_builds = ["@opencode-ai/cli"] }
-"github:k1LoW/git-wt" = "v0.29.0"
-dotenvx = "2.1.5"
-zellij = "0.44.3"
-duckdb = "1.5.4"
-codex = "0.142.5"
-fd = "10.4.2"
-tmux = "3.7b"
-crush = "0.81.0"
-gemini-cli = "0.49.0"
-ruby = "4.0.5"
+"github:k1LoW/git-wt" = "v0.30.0"
+dotenvx = "2.38.2"
+zellij = "0.46.0"
+duckdb = "1.5.6"
+codex = "0.171.0"
+fd = "10.5.2"
+tmux = "3.8"
+crush = "0.102.0"
+gemini-cli = "0.70.0"
+ruby = "4.0.10"
 
-pi = "1.3.0"
+pi = "1.6.0"
 
 # aws の環境をおそうじするやつ
-aws-nuke = "3.65.0"
+aws-nuke = "3.69.1"
 
 # AI コーディングエージェント向けターミナルワークスペースマネージャ (ADR-0033)
 herdr = "0.9.5"
 
 # Raku (Rakudo)。registry に無いので asdf プラグイン経由（下の [plugins] 参照）
-raku = "2026.07"
+raku = "2026.11"
 "npm:@mermaid-js/mermaid-cli" = "latest"
 
 # Playwright CLI (コマンド名は playwright-cli)。mise registry 未対応なので npm 経由 (ADR-0039)。
 # 更新は `npm view @playwright/cli version` を見て手で上げる。
-"npm:@playwright/cli" = "0.1.17"
+"npm:@playwright/cli" = "0.1.25"
 
 # hunk: AI エージェントが生成した diff をレビューするための TUI diff viewer
-hunk = "0.17.7"
+hunk = "0.25.0"
 pinact = "latest"
 goreleaser = "latest"
 just = "latest"
 
 # Go の既知脆弱性チェッカー
-"go:golang.org/x/vuln/cmd/govulncheck" = "1.6.0"
+"go:golang.org/x/vuln/cmd/govulncheck" = "1.10.0"
 
 # さくらのクラウド CLI
-"github:sacloud/usacloud" = "v1.22.8"
+"github:sacloud/usacloud" = "v1.22.12"
 
 [plugins]
 # rakudo.org のプレビルドバイナリを入れる asdf プラグイン。supply chain 方針により commit pin
