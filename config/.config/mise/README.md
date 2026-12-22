@@ -68,10 +68,11 @@ mise の perl (skaji/relocatable-perl) は、cpanm で入れたモジュール�
 `site_perl` に直接置く。そのため perl のバージョンを上げるとモジュールは引き継がれない。
 
 自分で入れたモジュールは `cpanfile` に列挙してある (依存で入るものは書かない)。
-perl を上げたら `config.toml` と lock を更新したあと、以下で入れ直す:
+perl を上げたら `config.toml` と lock を更新したあと、以下で入れ直す。
+通常の CPAN モジュール導入ではテストを省略する。
 
 ```bash
-cpanm --installdeps --cpanfile ~/.config/mise/cpanfile .
+cpanm --notest --installdeps --cpanfile ~/.config/mise/cpanfile .
 ```
 
 新しくモジュールを常用するようになったら `cpanfile` にも追記する。

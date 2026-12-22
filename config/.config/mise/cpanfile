@@ -1,7 +1,7 @@
 # mise で入れた perl にグローバルに入れておく CPAN モジュール。
 # 依存として入るものは書かず、自分で入れたものだけを列挙する。
 # perl のバージョンを上げたら以下で入れ直す (README.md 参照):
-#   cpanm --installdeps --cpanfile ~/.config/mise/cpanfile .
+#   cpanm --notest --installdeps --cpanfile ~/.config/mise/cpanfile .
 
 # CPAN モジュール開発
 requires 'Minilla';
