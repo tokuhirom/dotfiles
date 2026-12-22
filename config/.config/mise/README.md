@@ -67,13 +67,23 @@ dotfiles 管理外のファイルが `~/.config/mise/` にある場合はエラ�
 mise の perl (skaji/relocatable-perl) は、cpanm で入れたモジュールを perl 本体の
 `site_perl` に直接置く。そのため perl のバージョンを上げるとモジュールは引き継がれない。
 
-自分で入れたモジュールは `cpanfile` に列挙してある (依存で入るものは書かない)。
-perl を上げたら `config.toml` と lock を更新したあと、以下で入れ直す。
+常用モジュールは `cpanfile` に列挙してある。新規マシンでは以下で導入する。
 通常の CPAN モジュール導入ではテストを省略する。
 
 ```bash
 cpanm --notest --installdeps --cpanfile ~/.config/mise/cpanfile .
 ```
+
+Perl の更新時は旧バージョンをアンインストールせずに、新バージョンのインストール後、
+移行スクリプトに新旧の mise のバージョンを渡す。
+
+```bash
+~/dotfiles/setup/migrate-perl-modules.sh 5.44.0.0 5.44.0.1
+```
+
+スクリプトは `cpanfile` を導入し、旧 Perl のインストール済みディストリビューションを
+新 Perl と照合して、不足分を再導入する。移行完了は配布物とモジュールファイルの全件照合で確認する。
+`cpanfile` に未記載のモジュールも引き継がれる。
 
 新しくモジュールを常用するようになったら `cpanfile` にも追記する。
 

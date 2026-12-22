@@ -1,11 +1,34 @@
 # mise で入れた perl にグローバルに入れておく CPAN モジュール。
-# 依存として入るものは書かず、自分で入れたものだけを列挙する。
-# perl のバージョンを上げたら以下で入れ直す (README.md 参照):
-#   cpanm --notest --installdeps --cpanfile ~/.config/mise/cpanfile .
+# 常用モジュールと旧環境の依存関係から推定した最上位ディストリビューションを列挙する。
+# Perl 更新時は setup/migrate-perl-modules.sh で旧環境の全ディストリビューションを移行する (README.md 参照)。
 
 # CPAN モジュール開発
 requires 'Minilla';
 requires 'App::ChangeShebang';
+requires 'Version::Next';
+requires 'CPAN::Meta::Check';
+requires 'CPAN::Uploader';
+requires 'Module::Build::Pluggable';
+requires 'Module::Find';
+requires 'Module::Functions';
+requires 'Spellunker';
+requires 'Test::CPAN::Meta';
+requires 'Test::Differences';
+requires 'Test::File';
+requires 'Test::File::ShareDir';
+requires 'Test::LeakTrace';
+requires 'Test::Memory::Cycle';
+requires 'Test::MinimumVersion::Fast';
+requires 'Test::Mock::Guard';
+requires 'Test::Needs';
+requires 'Test::Output';
+requires 'Test::Perl::Critic';
+requires 'Test::Pod';
+requires 'Test::UseAllModules';
+requires 'Test::Warn';
+requires 'Test::Warnings';
+requires 'Test::Without::Module';
+requires 'Test2::Plugin::NoWarnings';
 
 # Web / HTTP
 requires 'Starlet';
@@ -17,14 +40,47 @@ requires 'Test::Fake::HTTPD';
 requires 'Net::DNS::Lite';
 requires 'Net::IDN::Encode';
 requires 'Mozilla::CA';
+requires 'Amon2::DBI';
+requires 'Amon2::Plugin::Web::CSRFDefender';
+requires 'Furl';
+requires 'HTML::StickyQuery';
+requires 'HTML::TreeBuilder::XPath';
+requires 'HTTP::CookieJar';
+requires 'HTTP::Server::Simple';
+requires 'HTTP::Session';
+requires 'Net::DNS';
+requires 'Plack::Middleware::ReverseProxy';
+requires 'Protocol::WebSocket';
+requires 'Router::Simple::Sinatraish';
+requires 'Test::WWW::Mechanize::PSGI';
+requires 'Twiggy';
+
+# データベース
+requires 'DBD::SQLite';
+requires 'Teng';
 
 # テンプレート / テキスト処理
 requires 'Text::Xslate';
 requires 'Text::Markdown::Discount';
 requires 'Unicode::EastAsianWidth';
 requires 'XML::Twig';
+requires 'XML::LibXML';
+requires 'Text::MicroTemplate::Extended';
+requires 'Text::Xslate::Bridge::TT2Like';
+requires 'Tiffany';
 
 # その他
 requires 'Env::Sanctify';
 requires 'IO::Callback';
 requires 'Perl::Destruct::Level';
+requires 'Crypt::Rijndael';
+requires 'Crypt::SysRandom::XS';
+requires 'Cwd::Guard';
+requires 'Devel::CheckLib';
+requires 'File::Copy::Recursive::Reduced';
+requires 'File::HomeDir';
+requires 'IO::Stringy';
+requires 'IPC::Run3';
+requires 'IPC::System::Simple';
+requires 'JSON::XS';
+requires 'Mock::Config';
