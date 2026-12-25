@@ -48,7 +48,6 @@ dotfiles.default_mode = "symlink"
 "~/.config/wezterm/wezterm.lua" = {}
 "~/.config/starship.toml" = {}
 "~/.config/alacritty" = {}
-"~/.config/fish/config.fish" = {}
 # mise.lock も含めてディレクトリごと管理する (ADR-0023)
 "~/.config/mise" = {}
 "~/.config/zellij/config.kdl" = {}
