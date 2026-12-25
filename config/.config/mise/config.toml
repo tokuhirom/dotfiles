@@ -33,19 +33,12 @@ gh = "2.107.0"
 ghq = "1.12.0"
 # vim = "9.1.1825"
 watchexec = "2.9.1"
-bun = "1.4.5"
 terraform = "1.17.3"
 packer = "1.16.3"
-# opencode は更新頻度高いので brew によせる。。と思ったが、opencode がぶっ壊れてるケースの絞り込みとかもしたいので難しい。
-# opencode = "1.14.20"
-# opencode v2 (コマンド名は opencode2)。mise registry 未対応なので npm の next タグ経由で入れる。
-# 新しいバージョンは `npm view @opencode-ai/cli dist-tags` の next を見て手で上げる。
-# postinstall でプラットフォーム別バイナリを取得するので allow_builds が必須。
-# (npm_args = "--ignore-scripts=false" だと、mise 内蔵の aube でインストールされる環境で効かない)
-"npm:@opencode-ai/cli" = { version = "0.0.0-beta-17823", allow_builds = ["@opencode-ai/cli"] }
 "github:k1LoW/git-wt" = "v0.30.0"
 dotenvx = "2.38.2"
-zellij = "0.46.1"
+# 使わなくなったので無効化
+# zellij = "0.46.1"
 # 最近使っていないので無効化
 # duckdb = "1.5.6"
 codex = "0.177.4"
