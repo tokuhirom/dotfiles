@@ -23,6 +23,8 @@
 
 - アプリ名で検索して起動する。前方一致 > 頭文字 (`vsc` → Visual Studio Code) > 部分一致 > あいまい一致の順。
   同じ一致度なら、よく起動するものが上に来る。
+- 開いている間は IME をオフ (英数) にし、閉じたら元の入力ソースに戻す。
+  使う入力ソースは `launcher.lua` の `ASCII_SOURCES` で、ABC → U.S. → Google 日本語入力の英数の順に探す。
 - QuickLink は `quicklinks.lua` に書く。`{query}` を含むリンクは `キーワード 検索語` で開く。
 
 | 入力例 | 動作 |

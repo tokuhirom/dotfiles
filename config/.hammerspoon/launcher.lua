@@ -4,6 +4,7 @@
 -- - アプリ: /Applications などをスキャンし、名前で絞り込む
 --   (前方一致 > 頭文字 > 部分一致 > あいまい一致)。よく使うものほど上に出る
 -- - QuickLink: quicklinks.lua に定義。{query} を含むリンクは "keyword 検索語" で開く
+-- - 開いている間は IME をオフ (英数) にし、閉じたら元の入力ソースに戻す
 
 local M = {}
 
@@ -25,6 +26,13 @@ local APP_DIRS = {
 -- 起動回数 (よく使うものを上に出すため)
 local USAGE_KEY = "launcher.usage"
 local usage = hs.settings.get(USAGE_KEY) or {}
+
+-- 検索中は IME をオフ (英数) にする。最初に見つかった入力ソースを使う
+local ASCII_SOURCES = {
+    "com.apple.keylayout.ABC",
+    "com.apple.keylayout.US",
+    "com.google.inputmethod.Japanese.Roman",  -- Google 日本語入力の英数
+}
 
 local iconCache = {}
 local chooser
@@ -195,6 +203,38 @@ local function recordUsage(id)
     hs.settings.set(USAGE_KEY, usage)
 end
 
+--------------------------------------------------------------------------------
+-- IME の切り替え
+--------------------------------------------------------------------------------
+
+local prevSource  -- ランチャーを開く前の入力ソース (閉じたら戻す)
+
+local function asciiSource()
+    local available = {}
+    for _, id in ipairs(hs.keycodes.layouts(true)) do available[id] = true end
+    for _, id in ipairs(hs.keycodes.methods(true)) do available[id] = true end
+    for _, id in ipairs(ASCII_SOURCES) do
+        if available[id] then return id end
+    end
+end
+
+local function switchToAscii()
+    local ascii = asciiSource()
+    if not ascii then return end
+    local current = hs.keycodes.currentSourceID()
+    if current ~= ascii then
+        prevSource = current
+        hs.keycodes.currentSourceID(ascii)
+    end
+end
+
+local function restoreSource()
+    if prevSource then
+        hs.keycodes.currentSourceID(prevSource)
+        prevSource = nil
+    end
+end
+
 local function onChoice(choice)
     if not choice then return end
 
@@ -205,6 +245,7 @@ local function onChoice(choice)
         if choice.isTemplate then
             -- 検索語なしで選んだ場合は "keyword " を入れて開き直す
             hs.timer.doAfter(0.05, function()
+                switchToAscii()
                 chooser:show()
                 chooser:query((choice.keyword or "") .. " ")
             end)
@@ -216,6 +257,7 @@ local function onChoice(choice)
 end
 
 local function show()
+    switchToAscii()
     buildItems()  -- アプリの追加・削除を反映するため毎回スキャンする
     chooser:query("")
     updateChoices("")
@@ -228,6 +270,7 @@ function M.start()
     chooser:searchSubText(false)
     chooser:rows(10)
     chooser:queryChangedCallback(updateChoices)
+    chooser:hideCallback(restoreSource)
 
     -- デバッグ用 (hs CLI から package.loaded.launcher で参照できる)
     M.chooser = chooser
