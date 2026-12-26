@@ -97,7 +97,7 @@ brew "git"
 brew "rustup" # ~/.cargo/bin/{rustup,rustc,cargo} の実体 (rustup-init)。mise の rust もこれを使う
 
 # Swift
-brew "swiftlint"
+# brew "swiftlint" # 必要なリポジトリで mise で入れる
 
 # === CLI Utilities ===
 # File & text processing
