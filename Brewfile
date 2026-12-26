@@ -159,7 +159,7 @@ brew "inetutils"
 # brew "emacs"
 
 # === Build Tools ===
-brew "make"
+# brew "make" # macOS 標準の GNU Make 3.81 で十分
 
 # === Programming Languages ===
 # brew "python@3" # mise で入れる
