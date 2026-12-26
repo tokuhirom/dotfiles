@@ -247,7 +247,7 @@ cask "obsidian"
 # Utilities
 # cask "cleanshot"
 cask "caffeine"
-cask "meetingbar"
+# cask "meetingbar"
 # cask "jordanbaird-ice"
 # cask "cyberduck"        # 使ってない
 cask "ddpm"
@@ -281,8 +281,8 @@ cask "font-noto-sans-mono"
 cask "font-noto-serif-cjk-jp"
 
 # === Mac App Store ===
-mas "Get Plain Text", id: 508368068
+# mas "Get Plain Text", id: 508368068
 mas "LINE", id: 539883307
 mas "MindNode Classic", id: 1289197285
-mas "Pixelmator Pro", id: 1289583905
+# mas "Pixelmator Pro", id: 1289583905
 mas "Xcode", id: 497799835
