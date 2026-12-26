@@ -87,7 +87,7 @@
 
 ### 自動 (Claude Code の Remote Control)
 
-- Remote Control が有効な claude が動いている間、`hs.caffeinate` の `system` を有効にする (30 秒ごとに確認)。
+- Remote Control が有効な claude が動いている間、`hs.caffeinate` の `system` を有効にする (3 分ごとに確認)。
 - `caffeinate -s` と同じく **AC 接続時だけ** 効く。蓋を閉じてもスリープしない。
 - バッテリー駆動時や、Remote Control のセッションがないときは普段どおりスリープする。
 - 判定: `~/.claude/sessions/<pid>.json` に `bridgeSessionId` があり、その pid の claude が生きていること。

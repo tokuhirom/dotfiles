@@ -9,7 +9,7 @@ Claude Code は作業中だけ `caffeinate -i` を張るので、入力待ちに
 すぐスリープしてしまう。Caffeine を常に有効にすると、バッテリー駆動時も含めてスリープしなくなり、電池を消耗する。
 
 ## 決定
-Hammerspoon (`config/.hammerspoon/claude_keepawake.lua`) で 30 秒ごとに `~/.claude/sessions/*.json` を見て、
+Hammerspoon (`config/.hammerspoon/claude_keepawake.lua`) で 3 分ごとに `~/.claude/sessions/*.json` を見て、
 `bridgeSessionId` を持つ claude のプロセスが生きている間だけ `hs.caffeinate.set("system", true)` にする。
 
 ## 理由

@@ -13,7 +13,7 @@
 local M = {}
 
 local SESSIONS_DIR = os.getenv("HOME") .. "/.claude/sessions"
-local INTERVAL = 30          -- Remote Control セッションの確認間隔 (秒)
+local INTERVAL = 180         -- Remote Control セッションの確認間隔 (秒)
 local MANUAL_DURATION = 3600 -- 手動抑止の長さ (秒)
 
 local timer
