@@ -10,6 +10,7 @@
 | `init.lua` | アプリトグル・ウィンドウ配置・ランチャーの読み込み |
 | `launcher.lua` | ランチャー本体 (ADR-0042) |
 | `quicklinks.lua` | ランチャーの QuickLink 定義 |
+| `claude_keepawake.lua` | Claude Code の Remote Control 中はスリープさせない (ADR-0043) |
 
 ## ショートカット
 
@@ -74,6 +75,14 @@
 | キー | 動作 |
 |---|---|
 | `Ctrl+Alt+R` | 設定をリロード |
+
+## Claude Code Remote Control 中のスリープ抑止 (ADR-0043)
+
+- Remote Control が有効な claude が動いている間、`hs.caffeinate` の `system` を有効にする (30 秒ごとに確認)。
+- `caffeinate -s` と同じく **AC 接続時だけ** 効く。蓋を閉じてもスリープしない。
+- バッテリー駆動時や、Remote Control のセッションがないときは普段どおりスリープする。
+- 判定: `~/.claude/sessions/<pid>.json` に `bridgeSessionId` があり、その pid の claude が生きていること。
+- 状態の確認: `pmset -g assertions | grep hs.caffeinate`
 
 ## CLI
 
