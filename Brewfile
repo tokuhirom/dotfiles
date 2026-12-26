@@ -94,6 +94,7 @@ brew "perl"
 
 # Rust (cargo 含む)
 # brew "rust" # rust は cargo で入れないと、mise が RUSTUP_TOOLCHAIN を設定するため、わけわからんことになる。
+brew "rustup" # ~/.cargo/bin/{rustup,rustc,cargo} の実体 (rustup-init)。mise の rust もこれを使う
 
 # Swift
 brew "swiftlint"
@@ -245,7 +246,7 @@ cask "obsidian"
 
 # Utilities
 # cask "cleanshot"
-# cask "caffeine"
+cask "caffeine"
 cask "meetingbar"
 # cask "jordanbaird-ice"
 # cask "cyberduck"        # 使ってない
