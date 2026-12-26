@@ -106,8 +106,8 @@ brew "ripgrep"
 brew "the_silver_searcher"
 brew "bat"
 brew "fzf"
-brew "jq"
-brew "yq"
+# brew "jq" # 必要なリポジトリで mise で入れる
+# brew "yq" # 必要なリポジトリで mise で入れる
 # brew "pandoc"
 brew "nkf"
 brew "lv"
