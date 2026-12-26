@@ -7,14 +7,16 @@
 "~/.skhdrc" = {}
 
 # Homebrew の定期アップグレード (ADR-0041)
+# Intel Mac では Homebrew が bottle を提供しなくなり、upgrade が全部ソースビルドになるため無効化。
+# Apple Silicon で使うときはコメントを外して `mise bootstrap -E macos` する。
 # ~/Library/LaunchAgents/dev.mise.brew-autoupgrade.plist として登録される。
 # 第三者 tap の domt4/autoupdate の置き換え。24 時間ごと + ログイン時に実行。
-[bootstrap.macos.launchd.agents.brew-autoupgrade]
-program = "~/dotfiles/bin/brew-autoupgrade"
-run_at_load = true
-start_interval = 86400
-process_type = "Background"
-low_priority_io = true
-environment = { PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin" }
-stdout_path = "~/Library/Logs/brew-autoupgrade.log"
-stderr_path = "~/Library/Logs/brew-autoupgrade.log"
+# [bootstrap.macos.launchd.agents.brew-autoupgrade]
+# program = "~/dotfiles/bin/brew-autoupgrade"
+# run_at_load = true
+# start_interval = 86400
+# process_type = "Background"
+# low_priority_io = true
+# environment = { PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin" }
+# stdout_path = "~/Library/Logs/brew-autoupgrade.log"
+# stderr_path = "~/Library/Logs/brew-autoupgrade.log"

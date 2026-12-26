@@ -31,7 +31,7 @@ brew "bash"
 # brew "ant"
 # brew "bison"
 # brew "re2c"
-brew "rakudo"
+# brew "rakudo" # mise で入れる
 brew "gitleaks"
 
 # brew "mashiike/tap/actionspin"
@@ -50,7 +50,7 @@ brew "git"
 # brew "use-tusk/tap/fence"
 
 # GitHub tools
-brew "gh"
+# brew "gh" # mise で入れる
 # brew "actionlint" # actionlint も mise で入れる
 
 # === Container & Cloud Tools ===
@@ -83,14 +83,14 @@ brew "gh"
 # Python
 brew "ipython"
 # brew "cython"         # cython 別にいらない
-brew "uv"
+# brew "uv" # mise で入れる
 
 # Lua
 # brew "luarocks"       # 使ってない
 # brew "luacheck"
 
 # Perl
-brew "perl"
+# brew "perl" # mise で入れる
 
 # Rust (cargo 含む)
 # brew "rust" # rust は cargo で入れないと、mise が RUSTUP_TOOLCHAIN を設定するため、わけわからんことになる。
@@ -101,7 +101,7 @@ brew "swiftlint"
 
 # === CLI Utilities ===
 # File & text processing
-brew "fd"
+# brew "fd" # mise で入れる
 brew "ripgrep"
 brew "the_silver_searcher"
 brew "bat"
@@ -162,7 +162,7 @@ brew "vim"
 brew "make"
 
 # === Programming Languages ===
-brew "python@3"
+# brew "python@3" # mise で入れる
 brew "ruby"
 
 # === CLI Utilities ===

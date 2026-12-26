@@ -30,3 +30,14 @@
 - 定期アップグレードが自前の LaunchAgent (`dev.mise.brew-autoupgrade`) で動く。
 - 定義を消しても LaunchAgent は残るので、やめるときは
   `mise bootstrap services remove brew-autoupgrade` で削除する。
+
+## 追記 (2026-12-26): Intel Mac では無効化
+
+Homebrew は 2026 年 9 月で Intel Mac (x86_64) のサポートを終了し、bottle を提供しなくなった。
+Intel Mac では upgrade がほぼすべてソースビルド (cmake や rust/go ツールチェーンを含む) になり、
+24 時間ごとに長時間のビルドが走ってしまうため、`mise.macos.toml` の LaunchAgent 宣言を
+コメントアウトし、登録済みの agent も削除した。Apple Silicon で使うときにコメントを外す。
+
+あわせて、mise でも入れている formula (gh, uv, perl, fd, python@3, rakudo) は
+Brewfile からコメントアウトし、mise だけで管理する
+(python@3 は ipython の依存として引き続き入る)。
