@@ -11,12 +11,6 @@ if [ -d /Users ]; then
     export PATH="$_brew_prefix/opt/coreutils/libexec/gnubin:$PATH"
     export MANPATH="$_brew_prefix/opt/coreutils/libexec/gnuman:$MANPATH"
 
-    # use brew's ruby
-    export PATH="$_brew_prefix/opt/ruby/bin:$PATH"
-    export LDFLAGS="-L$_brew_prefix/opt/ruby/lib"
-    export CPPFLAGS="-I$_brew_prefix/opt/ruby/include"
-    export PKG_CONFIG_PATH="$_brew_prefix/opt/ruby/lib/pkgconfig"
-
     unset _brew_prefix
 
     # `code` command

@@ -163,7 +163,7 @@ brew "make"
 
 # === Programming Languages ===
 # brew "python@3" # mise で入れる
-brew "ruby"
+# brew "ruby" # 使わない (vim の依存としては入る)
 
 # === CLI Utilities ===
 brew "tree"
