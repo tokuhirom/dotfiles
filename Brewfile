@@ -109,7 +109,7 @@ brew "the_silver_searcher"
 # brew "jq" # macOS 15 から標準の /usr/bin/jq がある (bin/ のスクリプトはこれを使う)
 # brew "yq" # 必要なリポジトリで mise で入れる
 # brew "pandoc"
-brew "nkf"
+# brew "nkf" # 使っていない
 brew "lv"
 brew "bvi"
 
