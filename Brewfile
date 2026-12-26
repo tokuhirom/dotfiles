@@ -20,7 +20,7 @@
 # === Shell ===
 # ログインシェルは nix ではなく homebrew で管理
 brew "zsh"
-brew "bash"
+# brew "bash" # zsh を使っているので不要。スクリプトは macOS 標準の /bin/bash (3.2) で動く
 
 
 
