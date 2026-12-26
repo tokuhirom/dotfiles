@@ -102,10 +102,10 @@ brew "rustup" # ~/.cargo/bin/{rustup,rustc,cargo} の実体 (rustup-init)。mise
 # === CLI Utilities ===
 # File & text processing
 # brew "fd" # mise で入れる
-brew "ripgrep"
+# brew "ripgrep" # mise で入れる (Intel Mac で Homebrew だと rust/go のソースビルドになるため)
 brew "the_silver_searcher"
-brew "bat"
-brew "fzf"
+# brew "bat" # mise で入れる (Intel Mac で Homebrew だと rust/go のソースビルドになるため)
+# brew "fzf" # mise で入れる (Intel Mac で Homebrew だと rust/go のソースビルドになるため)
 # brew "jq" # macOS 15 から標準の /usr/bin/jq がある (bin/ のスクリプトはこれを使う)
 # brew "yq" # 必要なリポジトリで mise で入れる
 # brew "pandoc"
