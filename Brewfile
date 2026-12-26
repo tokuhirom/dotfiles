@@ -32,7 +32,7 @@ brew "zsh"
 # brew "bison"
 # brew "re2c"
 # brew "rakudo" # mise で入れる
-brew "gitleaks"
+# brew "gitleaks" # 使っていない
 
 # brew "mashiike/tap/actionspin"
 
