@@ -126,8 +126,8 @@ brew "bvi"
 # Networking tools
 brew "curl"
 brew "wget"
-brew "nmap"
-brew "ngrep"
+# brew "nmap" # 必要なら mise で入れる
+# brew "ngrep" # 必要なら mise で入れる
 brew "whois"
 brew "inetutils"
 
