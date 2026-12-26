@@ -45,7 +45,8 @@ codex = "0.177.4"
 fd = "10.5.2"
 tmux = "3.8"
 crush = "1.0.0"
-ruby = "4.0.10"
+# Intel Mac (macos-x64) には precompiled バイナリが無く compile = false だと入らないので無効化
+# ruby = "4.0.10"
 
 # aws の環境をおそうじするやつ
 aws-nuke = "3.69.1"
