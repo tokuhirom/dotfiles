@@ -1,0 +1,82 @@
+# Hammerspoon
+
+`~/.hammerspoon/` に symlink される (mise.toml の `[dotfiles]`)。
+設定を変えたら `Ctrl+Alt+R` でリロードする。
+
+## ファイル
+
+| ファイル | 内容 |
+|---|---|
+| `init.lua` | アプリトグル・ウィンドウ配置・ランチャーの読み込み |
+| `launcher.lua` | ランチャー本体 (ADR-0042) |
+| `quicklinks.lua` | ランチャーの QuickLink 定義 |
+
+## ショートカット
+
+### ランチャー (ADR-0042)
+
+| キー | 動作 |
+|---|---|
+| `Alt+Space` | ランチャーを開く / 閉じる |
+| `Enter` | 選択した項目を開く |
+| `Esc` | 閉じる |
+
+- アプリ名で検索して起動する。前方一致 > 頭文字 (`vsc` → Visual Studio Code) > 部分一致 > あいまい一致の順。
+  同じ一致度なら、よく起動するものが上に来る。
+- QuickLink は `quicklinks.lua` に書く。`{query}` を含むリンクは `キーワード 検索語` で開く。
+
+| 入力例 | 動作 |
+|---|---|
+| `g hammerspoon` | Google 検索 |
+| `gh dotfiles` | GitHub のリポジトリ検索 |
+| `eow 単語` | 英辞郎で検索 |
+| `tr hello` | Google 翻訳 |
+| `cpan Moo` | MetaCPAN 検索 |
+| `go chi` | pkg.go.dev 検索 |
+
+キーワードだけを入れて選ぶと、`キーワード ` が入った状態で開き直すので続けて検索語を打てる。
+
+### アプリトグル (`Ctrl+Alt+キー`)
+
+| キー | アプリ |
+|---|---|
+| `t` | WezTerm |
+| `b` | Google Chrome |
+| `f` | Firefox |
+| `g` | GoLand |
+| `v` | Visual Studio Code |
+| `m` | NoteBeam |
+| `o` | Obsidian |
+| `p` | Pike |
+| `s` | Slack (サブモニター) |
+| `l` | LINE (サブモニター) |
+| `j` | Logseq (サブモニター) |
+| `z` | zoom.us (サブモニター) |
+| `c` | Calendar (サブモニター) |
+| `1` | 1Password (サブモニター) |
+
+最前面のアプリのキーを素早く連打すると、ウィンドウサイズが
+左半分 → 右半分 → 中央 70% → 左 1/3 → 中央 1/3 → 右 1/3 → フルスクリーン と切り替わる。
+
+### ウィンドウ配置 (`Ctrl+Alt+Shift+キー`)
+
+| キー | 配置 |
+|---|---|
+| `z` / `x` | 左半分 / 右半分 |
+| `a` / `s` / `d` | 左 / 中央 / 右 1/3 |
+| `c` | 中央 70% |
+| `f` | フルスクリーン |
+
+### その他
+
+| キー | 動作 |
+|---|---|
+| `Ctrl+Alt+R` | 設定をリロード |
+
+## CLI
+
+`init.lua` で `hs.ipc` を読み込んでいるので、CLI から Lua を実行できる:
+
+```bash
+/Applications/Hammerspoon.app/Contents/Frameworks/hs/hs -c 'return 1+1'
+```

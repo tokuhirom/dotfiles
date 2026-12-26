@@ -62,6 +62,8 @@ dotfiles.default_mode = "symlink"
 "~/.claude/skills/deprecate-cpan-module/SKILL.md" = {}
 # Hammerspoon
 "~/.hammerspoon/init.lua" = {}
+"~/.hammerspoon/launcher.lua" = {}
+"~/.hammerspoon/quicklinks.lua" = {}
 
 # === OS パッケージ・個別ツールの導入 (bootstrap の最後に毎回実行される) ===
 # Phase 1 (ADR-0027): 既存の setup スクリプトを束ねるだけで中身は書き換えない。

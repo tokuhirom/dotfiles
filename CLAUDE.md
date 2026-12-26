@@ -94,6 +94,7 @@ ln -s ../config/.config/zellij/README.md cheat/zellij.md
 - `cheat xremap` - xremap (Linux)
 - `cheat mise` - mise (lockfile の更新手順など)
 - `cheat herdr` - herdr (AI エージェント向けターミナルワークスペースマネージャ)
+- `cheat hammerspoon` - Hammerspoon (ランチャー・アプリトグル・ウィンドウ配置)
 
 ## bin/ コマンド
 
