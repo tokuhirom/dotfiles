@@ -270,14 +270,14 @@ cask "uhk-agent"
 
 # Fonts
 cask "font-cica"
-# cask "font-fira-code-nerd-font"
-# cask "font-hack-nerd-font"
-# cask "font-hackgen-nerd"
-# cask "font-jetbrains-mono"
-# cask "font-jetbrains-mono-nerd-font"
-# cask "font-noto-sans-cjk-jp"
-# cask "font-noto-sans-mono"
-# cask "font-noto-serif-cjk-jp"
+cask "font-fira-code-nerd-font"
+cask "font-hack-nerd-font"
+cask "font-hackgen-nerd"
+cask "font-jetbrains-mono"
+cask "font-jetbrains-mono-nerd-font"
+cask "font-noto-sans-cjk-jp"
+cask "font-noto-sans-mono"
+cask "font-noto-serif-cjk-jp"
 
 # === Mac App Store ===
 mas "Get Plain Text", id: 508368068
