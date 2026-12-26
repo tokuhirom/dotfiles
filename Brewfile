@@ -246,7 +246,7 @@ cask "obsidian"
 
 # Utilities
 # cask "cleanshot"
-cask "caffeine"
+# cask "caffeine" # Hammerspoon (claude_keepawake.lua) のメニューバーで代替
 # cask "meetingbar"
 # cask "jordanbaird-ice"
 # cask "cyberduck"        # 使ってない

@@ -21,3 +21,9 @@ Hammerspoon (`config/.hammerspoon/claude_keepawake.lua`) で 30 秒ごとに `~/
 ## 結果
 - AC 接続中は、Remote Control のセッションがある限り蓋を閉じてもスリープしない。
 - セッションファイルの形式は Claude Code の内部仕様なので、変わったら判定を直す必要がある。
+
+## 追記 (2026-12-26): Caffeine をやめてメニューバーに統合
+
+Caffeine は有効にしたまま忘れやすく、バッテリー駆動時も電池を消耗するのでアンインストールした。
+代わりに `claude_keepawake.lua` でメニューバーに状態 (☕ / 💤) を出し、手動で
+「1 時間スリープさせない」(`hs.caffeinate` の `displayIdle`) を選べるようにした。手動の抑止は時間が来たら自動で解除する。

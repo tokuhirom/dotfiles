@@ -10,7 +10,7 @@
 | `init.lua` | アプリトグル・ウィンドウ配置・ランチャーの読み込み |
 | `launcher.lua` | ランチャー本体 (ADR-0042) |
 | `quicklinks.lua` | ランチャーの QuickLink 定義 |
-| `claude_keepawake.lua` | Claude Code の Remote Control 中はスリープさせない (ADR-0043) |
+| `claude_keepawake.lua` | スリープ抑止とメニューバーのインジケーター (ADR-0043) |
 
 ## ショートカット
 
@@ -76,7 +76,16 @@
 |---|---|
 | `Ctrl+Alt+R` | 設定をリロード |
 
-## Claude Code Remote Control 中のスリープ抑止 (ADR-0043)
+## スリープ抑止 (ADR-0043)
+
+メニューバーに ☕ (抑止中) / 💤 (抑止なし、普段どおりスリープする) を出す。Caffeine の代わり。
+
+### 手動
+
+- メニューバーの 💤 から「1 時間スリープさせない」を選ぶ。ディスプレイも消えない。
+- 1 時間で自動的に解除される (切り忘れ防止)。メニューから延長・解除もできる。
+
+### 自動 (Claude Code の Remote Control)
 
 - Remote Control が有効な claude が動いている間、`hs.caffeinate` の `system` を有効にする (30 秒ごとに確認)。
 - `caffeinate -s` と同じく **AC 接続時だけ** 効く。蓋を閉じてもスリープしない。
