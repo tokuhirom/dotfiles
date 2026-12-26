@@ -124,7 +124,7 @@ brew "bvi"
 # brew "w3m"
 
 # Networking tools
-brew "curl"
+# brew "curl" # macOS 標準の /usr/bin/curl で十分
 brew "wget"
 # brew "nmap" # 必要なら mise で入れる
 # brew "ngrep" # 必要なら mise で入れる
