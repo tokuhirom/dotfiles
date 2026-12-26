@@ -154,7 +154,7 @@ brew "inetutils"
 # brew "d2"               # diagrams
 
 # === Text Editors ===
-brew "vim"
+# brew "vim" # macOS 標準の /usr/bin/vim で十分
 # brew "neovim"
 # brew "emacs"
 
@@ -163,7 +163,7 @@ brew "make"
 
 # === Programming Languages ===
 # brew "python@3" # mise で入れる
-# brew "ruby" # 使わない (vim の依存としては入る)
+# brew "ruby" # 使わない
 
 # === CLI Utilities ===
 brew "tree"

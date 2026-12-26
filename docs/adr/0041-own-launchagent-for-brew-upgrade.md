@@ -40,4 +40,4 @@ Intel Mac では upgrade がほぼすべてソースビルド (cmake や rust/go
 
 あわせて、mise でも入れている formula (gh, uv, perl, fd, python@3, rakudo) は
 Brewfile からコメントアウトし、mise だけで管理する
-(python@3 は ipython の依存として引き続き入る)。
+(その後 ipython, ruby, vim も外し、Homebrew の python / ruby は無くなった)。
