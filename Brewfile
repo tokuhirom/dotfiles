@@ -209,7 +209,7 @@ cask "1password-cli"
 # Window Management
 # cask "aerospace"       # 今使ってない
 cask "alt-tab"
-cask "raycast"
+# cask "raycast"
 cask "karabiner-elements"
 cask "hammerspoon"
 
@@ -281,7 +281,6 @@ cask "font-noto-sans-mono"
 cask "font-noto-serif-cjk-jp"
 
 # === Mac App Store ===
-# mas "Get Plain Text", id: 508368068
 mas "LINE", id: 539883307
 mas "MindNode Classic", id: 1289197285
 # mas "Pixelmator Pro", id: 1289583905
