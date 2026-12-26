@@ -81,7 +81,7 @@ brew "git"
 
 # === Programming Languages & Tools ===
 # Python
-brew "ipython"
+# brew "ipython" # 使っていない
 # brew "cython"         # cython 別にいらない
 # brew "uv" # mise で入れる
 
