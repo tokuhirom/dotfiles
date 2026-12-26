@@ -269,7 +269,7 @@ cask "uhk-agent"
 # cask "kiro"
 
 # Fonts
-# cask "font-cica"
+cask "font-cica"
 # cask "font-fira-code-nerd-font"
 # cask "font-hack-nerd-font"
 # cask "font-hackgen-nerd"
