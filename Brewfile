@@ -171,7 +171,7 @@ brew "tree"
 # brew "xz"
 
 # === Libraries ===
-# brew "coreutils"
+brew "coreutils"
 # brew "imagemagick"
 
 # === Terminal Multiplexers ===
