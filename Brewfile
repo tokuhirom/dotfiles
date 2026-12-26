@@ -217,7 +217,7 @@ cask "hammerspoon"
 cask "wezterm"
 
 # AI & Coding Assistants
-# cask "claude-code" # native install のほうがよさそう
+cask "claude-code" # native install のほうがよさそうだが、現状は cask で入っているので消さない
 # cask "tokuhirom/tap/notebeam"
 # cask "tokuhirom/tap/sakpilot"
 
