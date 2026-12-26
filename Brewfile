@@ -234,7 +234,7 @@ cask "discord"
 
 # Development Tools
 cask "visual-studio-code"
-cask "jetbrains-toolbox"
+# cask "jetbrains-toolbox" # 使わなくなった
 # cask "zed"
 
 # Text Editors
