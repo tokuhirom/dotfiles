@@ -1,0 +1,19 @@
+#!/bin/bash
+# Homebrew の定期アップグレード (ADR-0041)
+#
+# mise.macos.toml の [bootstrap.macos.launchd.agents.brew-autoupgrade] から
+# LaunchAgent として定期実行される。手動で実行してもよい。
+# 第三者 tap の domt4/autoupdate (brew autoupdate --upgrade --clean) の置き換え。
+#
+# ログ: ~/Library/Logs/brew-autoupgrade.log
+
+set -eu
+
+echo "==> $(date '+%Y-%m-%d %H:%M:%S') brew-autoupgrade 開始"
+
+brew update
+# sudo が必要な cask は非対話なので失敗しうるが、他のパッケージの更新は続ける
+brew upgrade || echo "warning: brew upgrade が一部失敗しました"
+brew cleanup
+
+echo "==> $(date '+%Y-%m-%d %H:%M:%S') brew-autoupgrade 完了"

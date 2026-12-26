@@ -100,6 +100,7 @@ ln -s ../config/.config/zellij/README.md cheat/zellij.md
 便利なコマンドは `bin/` に追加する:
 - `app-toggle <bundle-id> <app-name>` - アプリを workspace 1/9 間でトグル
 - `brew-sync` - Brewfile を同期（インストール + 不要パッケージ削除）
+- `brew-autoupgrade` - Homebrew の定期アップグレード（LaunchAgent から実行, ADR-0041）
 - `cheat <name>` - 設定ファイルのチートシート表示
 - `claude-statusline` - Claude Code の statusline (モデル名 + 週次レート制限のペース, ADR-0040)
 - `git-template-apply [dir...]` - 既存リポジトリに git hook テンプレートを配る (ADR-0037)

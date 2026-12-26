@@ -4,6 +4,4 @@ if [[ ! -e /usr/local/bin/brew ]]; then
 fi
 brew bundle
 
-brew tap homebrew/autoupdate
-brew autoupdate start --upgrade --clean
-
+# 定期アップグレードは mise.macos.toml の LaunchAgent (bin/brew-autoupgrade) で行う (ADR-0041)
