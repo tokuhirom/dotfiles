@@ -106,7 +106,7 @@ brew "ripgrep"
 brew "the_silver_searcher"
 brew "bat"
 brew "fzf"
-# brew "jq" # 必要なリポジトリで mise で入れる
+# brew "jq" # macOS 15 から標準の /usr/bin/jq がある (bin/ のスクリプトはこれを使う)
 # brew "yq" # 必要なリポジトリで mise で入れる
 # brew "pandoc"
 brew "nkf"
