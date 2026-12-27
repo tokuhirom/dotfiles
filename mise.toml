@@ -51,7 +51,6 @@ dotfiles.default_mode = "symlink"
 "~/.config/zellij/config.kdl" = {}
 # herdr はソケット/ログを ~/.config/herdr に書くため config.toml だけをリンク
 "~/.config/herdr/config.toml" = {}
-"~/.config/topydo" = {}
 # Claude skills (個別ファイル)
 "~/.claude/skills/tagpr/SKILL.md" = {}
 "~/.claude/skills/deprecate-cpan-module/SKILL.md" = {}

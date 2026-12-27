@@ -169,8 +169,6 @@ if [ -d /usr/local/go ]; then
 fi
 
 
-export TODO_FILE="$HOME/todo.txt"
-
 alias difit="npx difit"
 
 if [ -e "$HOME/.config/colima/default/docker.sock" ]; then

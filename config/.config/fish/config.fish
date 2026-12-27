@@ -106,7 +106,6 @@ end
 mise activate fish | source
 
 
-set -x TODO_FILE ~/todo.txt
 
 # uv
 fish_add_path "/Users/to-matsuno/.local/bin"
