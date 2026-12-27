@@ -946,57 +946,74 @@ url = "https://github.com/tokuhirom/logcmd/releases/download/v2026.407.0/logcmd_
 url_api = "https://api.github.com/repos/tokuhirom/logcmd/releases/assets/390543987"
 
 [[tools."github:tokuhirom/mdroll"]]
-version = "0.4.2"
+version = "0.4.3"
 backend = "github:tokuhirom/mdroll"
-unsupported_platforms = [
-    "macos-x64",
-    "macos-x64-baseline",
-]
 
 [tools."github:tokuhirom/mdroll"."platforms.linux-arm64"]
-checksum = "sha256:d0ae0468c31db41e7bbce22d9925cbd427b30b97435227f421e0056b383971a2"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811443"
+checksum = "sha256:5d8d749bbb80a08e89c8ad817db30cb47d8e042183ffb60d401be5c1a4d32b12"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949550057"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.linux-arm64-musl"]
-checksum = "sha256:d0ae0468c31db41e7bbce22d9925cbd427b30b97435227f421e0056b383971a2"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811443"
+checksum = "sha256:5d8d749bbb80a08e89c8ad817db30cb47d8e042183ffb60d401be5c1a4d32b12"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949550057"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.linux-x64"]
-checksum = "sha256:49cce55a1f7ba845544e97c082d59007e39441166364a7444a872ff101e985a8"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811446"
+checksum = "sha256:2c9feac44e721d33c86f0be221d044d2d529206e0693765393940a5987c4657f"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949549410"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.linux-x64-baseline"]
-checksum = "sha256:49cce55a1f7ba845544e97c082d59007e39441166364a7444a872ff101e985a8"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811446"
+checksum = "sha256:2c9feac44e721d33c86f0be221d044d2d529206e0693765393940a5987c4657f"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949549410"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.linux-x64-musl"]
-checksum = "sha256:49cce55a1f7ba845544e97c082d59007e39441166364a7444a872ff101e985a8"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811446"
+checksum = "sha256:2c9feac44e721d33c86f0be221d044d2d529206e0693765393940a5987c4657f"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949549410"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:49cce55a1f7ba845544e97c082d59007e39441166364a7444a872ff101e985a8"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811446"
+checksum = "sha256:2c9feac44e721d33c86f0be221d044d2d529206e0693765393940a5987c4657f"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949549410"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.macos-arm64"]
-checksum = "sha256:8d5bc8386cf7364bb1bde18d27403327bf74f24663fd294a9431115e970f7c0d"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497811282"
+checksum = "sha256:d047f5c12a6c383acd1da7858c7398258fedf53be1f3f65860965e7b4ca6a8c5"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949598561"
+provenance = "github-attestations"
+
+[tools."github:tokuhirom/mdroll"."platforms.macos-x64"]
+checksum = "sha256:bdb1aea3da47d882b1718bd38bc868cc691f6b15830de1551655ef80ae965697"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949572895"
+provenance = "github-attestations"
+
+[tools."github:tokuhirom/mdroll"."platforms.macos-x64-baseline"]
+checksum = "sha256:bdb1aea3da47d882b1718bd38bc868cc691f6b15830de1551655ef80ae965697"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949572895"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.windows-x64"]
-checksum = "sha256:2c1eb830c51f536f3d942c62ae9f1d966eb8061eca73d15cf3dcff2a2570b6d3"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497812758"
+checksum = "sha256:68d20fe96af3be77405d4ece997c89359f73e276fe3027e6b79999db7f102cfb"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949556876"
+provenance = "github-attestations"
 
 [tools."github:tokuhirom/mdroll"."platforms.windows-x64-baseline"]
-checksum = "sha256:2c1eb830c51f536f3d942c62ae9f1d966eb8061eca73d15cf3dcff2a2570b6d3"
-url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.2/mdroll-v0.4.2-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/497812758"
+checksum = "sha256:68d20fe96af3be77405d4ece997c89359f73e276fe3027e6b79999db7f102cfb"
+url = "https://github.com/tokuhirom/mdroll/releases/download/v0.4.3/mdroll-v0.4.3-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tokuhirom/mdroll/releases/assets/949556876"
+provenance = "github-attestations"
 
 [[tools."github:tokuhirom/mutsu"]]
 version = "1.0.0"
