@@ -68,15 +68,6 @@ zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:
 [ -f /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ] && source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # -------------------------------------------------------------------------
-# direnv
-# -------------------------------------------------------------------------
-
-# if command -v direnv &> /dev/null; then
-#     eval "$(direnv hook zsh)"
-# fi
-
-
-# -------------------------------------------------------------------------
 # Locale
 # -------------------------------------------------------------------------
 
@@ -87,14 +78,8 @@ export LANG=en_US.UTF-8
 # vim
 # -------------------------------------------------------------------------
 
-if which nvim &> /dev/null; then
- #  export EDITOR=nvim
- #  alias vi=nvim
- #  alias vim=nvim
-else
-    export EDITOR=vim
-    alias vi=vim
-fi
+export EDITOR=vim
+alias vi=vim
 
 # -------------------------------------------------------------------------
 # Alias - ls
@@ -132,15 +117,8 @@ export PAGER=less
 # support ANSI color in less
 export LESS=-R
 
-# export PAGER=bat
-
 [[ -d $HOME/dotfiles/bin/ ]] && export PATH="$PATH:$HOME/dotfiles/bin/"
 [[ -d $HOME/.local/bin/ ]] && export PATH="$HOME/.local/bin:$PATH"
-
-# なんのスクリプトかまったく思い出せないので一旦コメントアウト
-#   if [ -f /usr/share/doc/pkgfile/command-not-found.zsh ]; then
-#           source /usr/share/doc/pkgfile/command-not-found.zsh
-#   fi
 
 
 # -------------------------------------------------------------------------
@@ -183,9 +161,6 @@ source ~/dotfiles/config/zsh/init/cmd/prompt.sh
 source ~/dotfiles/config/zsh/init/cmd/zellij.sh
 source ~/dotfiles/config/zsh/init/cmd/cheat.sh
 source ~/dotfiles/config/zsh/init/cmd/tmux.sh
-
-# JetBrains Toolbox scripts (goland, idea, etc.)
-export PATH="$HOME/Library/Application Support/JetBrains/Toolbox/scripts:$PATH"
 
 if [ -d /usr/local/go ]; then
     export GOROOT=/usr/local/go

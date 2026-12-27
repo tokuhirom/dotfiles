@@ -72,22 +72,12 @@ if status is-interactive
     abbr -a ll ls -l
     abbr -a popd prevd
     abbr -a k kubectl
-    abbr -a vim nvim
-
-    # jif type -q nvim
-    # abbr -a vim nvim
-    # end
 
     fish_add_path ~/dotfiles/bin/
 
-    set jetbrains "$HOME/Library/Application Support/JetBrains/Toolbox/scripts/"
-    if test -d "$jetbrains"
-        fish_add_path "$jetbrains"
-    end
-
       fish_add_path /opt/homebrew/opt/postgresql@13/bin
 
-    set EDITOR nvim
+    set -gx EDITOR vim
 end
 
 
