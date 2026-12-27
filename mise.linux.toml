@@ -4,8 +4,5 @@
 
 [dotfiles]
 "~/.xinitrc" = {}
-"~/.config/i3/config" = {}
-"~/.config/polybar/config" = {}
-"~/.config/polybar/launch.sh" = {}
 "~/.config/xremap/config.yml" = {}
 "~/.config/environment.d/ibus.conf" = {}

@@ -34,7 +34,6 @@ dotfiles.default_mode = "symlink"
 "~/.vim/autoload/plug.vim" = {}
 # ターミナルマルチプレクサ
 "~/.tmux.conf" = {}
-"~/.screenrc" = {}
 # Git
 "~/.gitconfig" = {}
 "~/.gitignore_global" = {}
@@ -47,13 +46,11 @@ dotfiles.default_mode = "symlink"
 "~/.config/bat/config" = {}
 "~/.config/wezterm/wezterm.lua" = {}
 "~/.config/starship.toml" = {}
-"~/.config/alacritty" = {}
 # mise.lock も含めてディレクトリごと管理する (ADR-0023)
 "~/.config/mise" = {}
 "~/.config/zellij/config.kdl" = {}
 # herdr はソケット/ログを ~/.config/herdr に書くため config.toml だけをリンク
 "~/.config/herdr/config.toml" = {}
-"~/.config/ranger" = {}
 "~/.config/topydo" = {}
 # Claude skills (個別ファイル)
 "~/.claude/skills/tagpr/SKILL.md" = {}
@@ -75,7 +72,6 @@ cd ~/dotfiles
 
 # --- 全プラットフォーム共通 ---
 mkdir -p ~/.vim/tmp/
-./setup/setup-alacritty.sh
 ./setup/setup-go.sh
 ./setup/setup-claude.sh
 

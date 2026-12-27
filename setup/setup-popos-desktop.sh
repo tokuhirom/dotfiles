@@ -31,9 +31,6 @@ sudo apt install -y xsel gnome-tweaks slack
 # クリップボード
 sudo apt install -y xclip wl-clipboard
 
-# ウィンドウ管理
-sudo apt install -y i3 i3status i3lock rofi polybar dunst xss-lock
-
 # フォント
 sudo apt install -y fonts-noto fonts-noto-cjk fonts-noto-color-emoji fonts-font-awesome
 
