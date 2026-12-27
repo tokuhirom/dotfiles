@@ -7,6 +7,11 @@
 
 2026-06-13
 
+## 監査後の変更
+
+- 2026-12-27: vim-plug をやめ、commit の固定は `.vimrc` から `mise.toml` に移した (ADR-0046)。
+  editorconfig-vim は Vim 同梱版に切り替えた。残りの 9 プラグインの commit は監査時と同じ。
+
 ## 監査範囲・観点
 
 各プラグインの pin した commit に固定された状態の全ファイル

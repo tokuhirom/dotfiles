@@ -5,29 +5,39 @@
 commit 固定している全 vim プラグインのソースコード監査記録は
 [AUDIT.md](AUDIT.md) を参照 (ADR-0025)。
 
-## autoload/plug.vim (vim-plug 本体)
+## プラグインの管理 (ADR-0046)
 
-supply chain risk 低減のため、vim-plug 本体をこのリポジトリに vendoring している
-(ADR-0017)。curl で master から取得する手順は廃止した。
+vim-plug は使わず、mise の `[bootstrap.repos]` と Vim 標準のパッケージ機能で管理する。
 
-- 取得元: https://github.com/junegunn/vim-plug
-- pin している commit: `3f17a5cc3d7b0b7699bb5963fef9435a839dada0` (2025-11-06)
-- SHA-256: `e0999e57304865e75f5b15ee8637dc4ce5ba95917557f38f7cb63d454b53cfb4`
-- ライセンス: MIT (`plug.vim.LICENSE` として同梱)
+- 取得元と commit hash: `mise.toml` の `[bootstrap.repos]`
+- 読み込むプラグインの選択: `.vimrc` の `packadd!`
+- 取得先: `~/.vim/pack/plugins/opt/<プラグイン名>`
 
-### 更新手順
+editorconfig は Vim 9.1 に同梱されているものを使う。
 
-upstream の変更内容を確認した上で、git 経由で取得して commit hash で検証する
-(raw URL からの curl は使わない):
+### 取得と状態確認
 
 ```bash
-git clone https://github.com/junegunn/vim-plug.git /tmp/vim-plug
-cd /tmp/vim-plug
-git log --oneline plug.vim   # 変更内容をレビュー
-PIN=<新しい commit hash>
-git show $PIN:plug.vim > ~/dotfiles/config/.vim/autoload/plug.vim
-git show $PIN:LICENSE  > ~/dotfiles/config/.vim/autoload/plug.vim.LICENSE
-sha256sum ~/dotfiles/config/.vim/autoload/plug.vim
+cd ~/dotfiles
+mise bootstrap repos apply     # 未取得のものを取得し、指定の commit に合わせる
+mise bootstrap repos status    # 状態を確認する
 ```
 
-更新したらこの README の commit hash と SHA-256 も書き換えること。
+`./setup.sh` でも取得される。
+
+### 追加
+
+1. ソースコードを確認し、commit hash を決めて `mise.toml` に書く
+2. `.vimrc` に `silent! packadd! <プラグイン名>` を足す
+3. `mise bootstrap repos apply` を実行する
+
+### 更新
+
+upstream の差分を確認した上で、`mise.toml` の `ref` を書き換えて
+`mise bootstrap repos apply` を実行する。必要に応じて [AUDIT.md](AUDIT.md) も更新する。
+
+### 削除
+
+`mise.toml` と `.vimrc` から行を消す。mise は取得済みのディレクトリを消さないので、
+`~/.vim/pack/plugins/opt/<プラグイン名>` は手動で削除する
+(`.vimrc` から消せば、残っていても読み込まれない)。

@@ -1,19 +1,13 @@
 " *************************************************************************
 " tokuhirom's .vimrc file.
 "
-" vim-plug 本体は dotfiles に vendoring 済み (config/.vim/autoload/plug.vim)。
-" link.sh で ~/.vim/autoload/plug.vim に symlink される。
-" 更新手順は config/.vim/README.md を参照 (ADR-0017)。
+" プラグインは mise の [bootstrap.repos] で ~/.vim/pack/plugins/opt/ に取得する。
+" 追加・更新の手順は config/.vim/README.md を参照 (ADR-0046)。
 "
 " :e ++enc=cp932
 " :e ++enc=euc-jp
 "
 " *************************************************************************
-
-" -------------------------------------------------------------------------
-" :PlugInstall  Install plugins
-" :PlugUpdate   Update plugins
-" -------------------------------------------------------------------------
 
 " -------------------------------------------------------------------------
 " Basic settings.
@@ -71,39 +65,37 @@
 " -------------------------------------------------------------------------
 " vim plugins
 "
-" supply chain risk 低減のため、全プラグインを commit hash で固定している。
-" 更新する場合は upstream の変更内容を確認した上でハッシュを書き換えて
-" :PlugUpdate を実行すること。
+" 取得元と commit hash は mise.toml の [bootstrap.repos] で固定している。
+" ここでは読み込むプラグインを選ぶだけ。plugin/ 以下は .vimrc の読み込み後に
+" 実行されるので、g: 変数の設定は後ろに書いてよい。
+" silent! は、未取得のマシンでも vim を起動できるようにするため。
 " -------------------------------------------------------------------------
 
-    filetype off                  " required
-
-    call plug#begin('~/.vim/plugged')
+    filetype off                  " ftdetect を読み直すため、packadd! の前に必要
 
     " ctrlp
-    Plug 'ctrlpvim/ctrlp.vim', { 'commit': '86872f021c4e245e3c583054fda82fb820a2faee' }
+    silent! packadd! ctrlp.vim
 
     " color scheme
-    " Plug 'w0ng/vim-hybrid'
-    Plug 'morhetz/gruvbox', { 'commit': '697c00291db857ca0af00ec154e5bd514a79191f' }
+    silent! packadd! gruvbox
 
     " language support
-    Plug 'fatih/vim-go', { 'commit': 'fc429c8e2c70c7964065a7e9631cca6da46a8f15' }
-    Plug 'tokuhirom/vim-markdown', { 'commit': '40091fc12ce3188978d13c464f84b946b29f6345' }
-    Plug 'vim-perl/vim-perl', { 'commit': '25ecb0061a3558d242a471b162aad20e4308815d' }
-    Plug 'moznion/vim-cpanfile', { 'commit': 'd69eb9aee5c60da6ff68b8fc3058b69bf5a4f6d9' }
+    silent! packadd! vim-go
+    silent! packadd! vim-markdown
+    silent! packadd! vim-perl
+    silent! packadd! vim-cpanfile
 
     " quickfix の該当箇所にカーソルを移動させるとエラー内容がコマンドウィンドウに出力される
-    Plug 'dannyob/quickfixstatus', { 'commit': 'fd3875b914fc51bbefefa8c4995588c088163053' }
+    silent! packadd! quickfixstatus
 
     " Perl thing
-    Plug 'y-uuki/perl-local-lib-path.vim', { 'commit': '5cdf5f22f86893ac9559b74eeaf759a3c7d32809' }
+    silent! packadd! perl-local-lib-path.vim
 
-    Plug 'fholgado/minibufexpl.vim', { 'commit': 'ad72976ca3df4585d49aa296799f14f3b34cf953' }
+    silent! packadd! minibufexpl.vim
 
-    Plug 'editorconfig/editorconfig-vim', { 'commit': '13b86c5c691785ffbf2d6508c621dabb08e93df0' }
+    " Vim 9.1 に同梱されているもの
+    silent! packadd! editorconfig
 
-    call plug#end()
     filetype plugin indent on
 
 " ------------------------------------------------------------------------- 
@@ -114,8 +106,7 @@
     set t_Co=256
     set background=dark
 
-    " colorscheme hybrid
-    colorscheme gruvbox
+    silent! colorscheme gruvbox
 
 "---------------------------------------------------------------------------
 " search

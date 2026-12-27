@@ -30,8 +30,6 @@ dotfiles.default_mode = "symlink"
 "~/.vimrc" = {}
 "~/.ideavimrc" = {}
 "~/.emacs.d" = {}
-# vim-plug 本体 (リポジトリに vendoring 済み, ADR-0017)
-"~/.vim/autoload/plug.vim" = {}
 # ターミナルマルチプレクサ
 "~/.tmux.conf" = {}
 # Git
@@ -54,6 +52,20 @@ dotfiles.default_mode = "symlink"
 # Claude skills (個別ファイル)
 "~/.claude/skills/tagpr/SKILL.md" = {}
 "~/.claude/skills/deprecate-cpan-module/SKILL.md" = {}
+
+# === vim プラグイン (ADR-0046) ===
+# supply chain risk 低減のため、全プラグインを commit hash で固定する (ADR-0016)。
+# 追加・削除・更新の手順は config/.vim/README.md を参照。
+[bootstrap.repos]
+"~/.vim/pack/plugins/opt/ctrlp.vim" = { url = "https://github.com/ctrlpvim/ctrlp.vim.git", ref = "86872f021c4e245e3c583054fda82fb820a2faee" }
+"~/.vim/pack/plugins/opt/gruvbox" = { url = "https://github.com/morhetz/gruvbox.git", ref = "697c00291db857ca0af00ec154e5bd514a79191f" }
+"~/.vim/pack/plugins/opt/vim-go" = { url = "https://github.com/fatih/vim-go.git", ref = "fc429c8e2c70c7964065a7e9631cca6da46a8f15" }
+"~/.vim/pack/plugins/opt/vim-markdown" = { url = "https://github.com/tokuhirom/vim-markdown.git", ref = "40091fc12ce3188978d13c464f84b946b29f6345" }
+"~/.vim/pack/plugins/opt/vim-perl" = { url = "https://github.com/vim-perl/vim-perl.git", ref = "25ecb0061a3558d242a471b162aad20e4308815d" }
+"~/.vim/pack/plugins/opt/vim-cpanfile" = { url = "https://github.com/moznion/vim-cpanfile.git", ref = "d69eb9aee5c60da6ff68b8fc3058b69bf5a4f6d9" }
+"~/.vim/pack/plugins/opt/quickfixstatus" = { url = "https://github.com/dannyob/quickfixstatus.git", ref = "fd3875b914fc51bbefefa8c4995588c088163053" }
+"~/.vim/pack/plugins/opt/perl-local-lib-path.vim" = { url = "https://github.com/y-uuki/perl-local-lib-path.vim.git", ref = "5cdf5f22f86893ac9559b74eeaf759a3c7d32809" }
+"~/.vim/pack/plugins/opt/minibufexpl.vim" = { url = "https://github.com/fholgado/minibufexpl.vim.git", ref = "ad72976ca3df4585d49aa296799f14f3b34cf953" }
 
 # === OS パッケージ・個別ツールの導入 (bootstrap の最後に毎回実行される) ===
 # Phase 1 (ADR-0027): 既存の setup スクリプトを束ねるだけで中身は書き換えない。
