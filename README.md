@@ -82,11 +82,8 @@ cheat mise
 - ターミナル
   - Terminal.app -> iTerm2 -> wezterm -> alacritty -> wezterm(2026)
   - :o: wezterm
-    - aerospace との組み合わせで最高の選択
   - :x: alacritty
-    - aerospace と相性が悪い
   - :x: ghostty
-    - aerospace と相性が悪い
 - プログラミング言語・ツールの管理
   - (plenv, nodeenv など...) -> mise(2025) -> devbox(2026) -> mise(2026)
   - :o: mise
@@ -113,12 +110,12 @@ cheat mise
       - copy mode は相変わらず tmux の方が便利だけど
 - シェル
   - bash -> zsh -> fish(2025) -> zsh(2026-)
+  - :o: zsh
+    - 結局 fish から zsh に戻した
   - :x: fish
     - 優れたインタラクティブシェル
     - :( bash と互換性がない
-    - しばらく使ったけど、特にメリットないので、zsh に戻したい気もする
-  - zsh
-    - 結局 fish から zsh に戻した
+    - しばらく使ったけど、特にメリットがなかった
   - bash
     - Mac に入ってる Bash はライセンスの関係上絶妙に古いので、そのへん考えるのがめんどくさい。
 - Mac パッケージ管理
