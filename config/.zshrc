@@ -187,20 +187,6 @@ source ~/dotfiles/config/zsh/init/cmd/tmux.sh
 # JetBrains Toolbox scripts (goland, idea, etc.)
 export PATH="$HOME/Library/Application Support/JetBrains/Toolbox/scripts:$PATH"
 
-export PATH="$HOME/.tiup/bin:$PATH"
-
-export PATH="/opt/homebrew/opt/mysql@8.4/bin:$PATH"
-
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:$HOME/.lmstudio/bin"
-# End of LM Studio CLI section
-
-
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:$HOME/.lmstudio/bin"
-# End of LM Studio CLI section
-
-
 if [ -d /usr/local/go ]; then
     export GOROOT=/usr/local/go
     export GOPATH=$HOME/go

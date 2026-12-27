@@ -43,7 +43,6 @@ brew "git"
 # brew "lefthook" # lefthook は mise で入れる
 
 # ai
-# brew "lm-studio"
 # brew "pchuri/tap/confluence-cli"
 
 # https://github.com/Use-Tusk/fence

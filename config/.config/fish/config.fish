@@ -80,10 +80,6 @@ if status is-interactive
 
     fish_add_path ~/dotfiles/bin/
 
-    if test -d /opt/homebrew/opt/mysql@8.4/bin/
-        fish_add_path /opt/homebrew/opt/mysql@8.4/bin/
-    end
-
     set jetbrains "$HOME/Library/Application Support/JetBrains/Toolbox/scripts/"
     if test -d "$jetbrains"
         fish_add_path "$jetbrains"
