@@ -3,6 +3,11 @@
 # link.sh の `if [ "$(uname)" = "Darwin" ]` ブロックに相当。
 
 [dotfiles]
+# Hammerspoon
+"~/.hammerspoon/init.lua" = {}
+"~/.hammerspoon/launcher.lua" = {}
+"~/.hammerspoon/quicklinks.lua" = {}
+"~/.hammerspoon/claude_keepawake.lua" = {}
 
 # Homebrew の定期アップグレード (ADR-0041)
 # Intel Mac では Homebrew が bottle を提供しなくなり、upgrade が全部ソースビルドになるため無効化。

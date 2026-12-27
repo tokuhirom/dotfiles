@@ -1,6 +1,6 @@
 # Hammerspoon
 
-`~/.hammerspoon/` に symlink される (mise.toml の `[dotfiles]`)。
+`~/.hammerspoon/` に symlink される (mise.macos.toml の `[dotfiles]`)。
 設定を変えたら `Ctrl+Alt+R` でリロードする。
 
 ## ファイル
