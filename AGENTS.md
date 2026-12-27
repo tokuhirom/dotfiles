@@ -54,8 +54,7 @@ bin/brew-sync
 
 ## 主要な設定ファイルのパス
 
-- **aerospace**: `config/.config/aerospace/aerospace.toml`
-- **sketchybar**: `config/.config/sketchybar/sketchybarrc`
+- **hammerspoon**: `config/.hammerspoon/init.lua`
 - **zellij**: `config/.config/zellij/config.kdl`
 - **wezterm**: `config/.config/wezterm/wezterm.lua`
 - **zsh**: `config/.zshrc`
@@ -63,17 +62,14 @@ bin/brew-sync
 
 ## ショートカットキーの設定
 
-ショートカットキーを設定する際は、aerospace のキーバインドと競合しないように注意すること。
+ショートカットキーを設定する際は、Hammerspoon のキーバインドと競合しないように注意すること。
 
-aerospace で使用中のキー:
-- `Alt + h/j/k/l` - フォーカス移動
-- `Alt + Shift + h/j/k/l` - ウィンドウ移動
-- `Alt + 1/2` - ワークスペース切り替え
-- `Alt + Shift + 1/2/0` - ウィンドウをワークスペースに移動
-- `Ctrl + Alt + t/b/g/v` - アプリトグル ws1（WezTerm/Chrome/GoLand/VSCode）
-- `Ctrl + Alt + o/s/l/j/z/c` - アプリトグル ws2（Obsidian/Slack/LINE/Logseq/Zoom/Calendar）
+Hammerspoon で使用中のキー:
+- `Alt + Space` - ランチャー
+- `Ctrl + Alt + <キー>` - アプリトグル、設定リロード（`r`）
+- `Ctrl + Alt + Shift + z/x/a/s/d/f/c` - ウィンドウ配置
 
-設定前に `config/.config/aerospace/aerospace.toml` を確認すること。
+設定前に `config/.hammerspoon/README.md` と `config/.hammerspoon/init.lua` を確認すること。
 
 ## config/.config 下の設定ファイル
 
@@ -88,7 +84,6 @@ ln -s ../config/.config/zellij/README.md cheat/zellij.md
 ```
 
 現在 cheat でアクセスできる設定:
-- `cheat aerospace` - aerospace
 - `cheat zellij` / `cheat zj` - zellij
 - `cheat wezterm` - wezterm
 - `cheat xremap` - xremap (Linux)
@@ -99,7 +94,6 @@ ln -s ../config/.config/zellij/README.md cheat/zellij.md
 ## bin/ コマンド
 
 便利なコマンドは `bin/` に追加する:
-- `app-toggle <bundle-id> <app-name>` - アプリを workspace 1/9 間でトグル
 - `brew-sync` - Brewfile を同期（インストール + 不要パッケージ削除）
 - `brew-autoupgrade` - Homebrew の定期アップグレード（LaunchAgent から実行, ADR-0041）
 - `cheat <name>` - 設定ファイルのチートシート表示

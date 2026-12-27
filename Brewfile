@@ -5,8 +5,7 @@
 # 原則として、開発ツールなどは apple containers の中で動かすものとし、OS 側を保護するものとする。
 
 # === Taps ===
-# tap "nikitabobko/tap"       # aerospace
-# tap "felixkratz/formulae"   # borders, sketchybar
+# tap "felixkratz/formulae"   # borders
 # tap "sacloud/usacloud"      # usacloud
 # tap "k1low/tap"             # runn, tbls
 # tap "charmbracelet/tap"     # crush
@@ -206,7 +205,6 @@ cask "1password"
 cask "1password-cli"
 
 # Window Management
-# cask "aerospace"       # 今使ってない
 cask "alt-tab"
 # cask "raycast"
 cask "karabiner-elements"

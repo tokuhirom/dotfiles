@@ -55,8 +55,6 @@ dotfiles.default_mode = "symlink"
 "~/.config/herdr/config.toml" = {}
 "~/.config/ranger" = {}
 "~/.config/topydo" = {}
-"~/.config/aerospace/aerospace.toml" = {}
-"~/.config/sketchybar" = {}
 # Claude skills (個別ファイル)
 "~/.claude/skills/tagpr/SKILL.md" = {}
 "~/.claude/skills/deprecate-cpan-module/SKILL.md" = {}
