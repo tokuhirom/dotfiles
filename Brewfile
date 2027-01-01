@@ -37,7 +37,6 @@ cask "1password"
 cask "1password-cli"
 
 # Window Management & Input
-cask "alt-tab"
 cask "hammerspoon"
 cask "karabiner-elements"
 
@@ -79,5 +78,4 @@ cask "font-noto-serif-cjk-jp"
 
 # === Mac App Store ===
 mas "LINE", id: 539883307
-mas "MindNode Classic", id: 1289197285
 mas "Xcode", id: 497799835
